@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scholarship Information Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="topbar">
+        <div class="logo">Scholarship Portal</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#scholarships">Scholarships</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <p class="small-heading">INTERNATIONAL EDUCATION DATABASE</p>
+            <h1>Find the right scholarship for your future.</h1>
+            <p class="hero-text">
+                Explore international scholarship programmes, compare their
+                benefits and understand the requirements before applying.
+            </p>
+            <a href="#scholarships" class="main-button">Explore scholarships</a>
+        </section>
+
+        <section class="overview">
+            <div class="overview-item">
+                <h2 id="totalScholarships">05</h2>
+                <p>Scholarship programmes</p>
+            </div>
+            <div class="overview-item">
+                <h2>05</h2>
+                <p>Countries covered</p>
+            </div>
+            <div class="overview-item">
+                <h2>2026–27</h2>
+                <p>Reference academic cycle</p>
+            </div>
+        </section>
+
+        <section class="content-section" id="scholarships">
+            <div class="section-heading">
+                <div>
+                    <p class="small-heading">EXPLORE OPPORTUNITIES</p>
+                    <h2>Scholarship directory</h2>
+                    <p class="section-description">
+                        Search and compare funding opportunities for
+                        undergraduate international students.
+                    </p>
+                </div>
+            </div>
+
+            <div class="filters">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search by scholarship or country..."
+                >
+
+                <select id="countryFilter">
+                    <option value="all">All countries</option>
+                    <option value="Russia">Russia</option>
+                    <option value="China">China</option>
+                    <option value="Italy">Italy</option>
+                    <option value="Indonesia">Indonesia</option>
+                    <option value="Hungary">Hungary</option>
+                </select>
+            </div>
+
+            <div id="scholarshipList" class="scholarship-list"></div>
+
+            <p id="noResults" class="no-results" style="display:none;">
+                No scholarships found. Try another search.
+            </p>
+        </section>
+
+        <section class="information-section" id="about">
+            <p class="small-heading">BEFORE YOU APPLY</p>
+            <h2>Important information</h2>
+
+            <div class="information-grid">
+                <div class="info-box">
+                    <h3>Check eligibility</h3>
+                    <p>
+                        Every scholarship has its own academic, age,
+                        nationality and language requirements. Meeting the
+                        minimum requirements does not guarantee selection.
+                    </p>
+                </div>
+
+                <div class="info-box">
+                    <h3>Prepare documents</h3>
+                    <p>
+                        Common documents include academic certificates,
+                        passport, photographs, recommendation letters,
+                        medical documents and a motivation letter.
+                    </p>
+                </div>
+
+                <div class="info-box">
+                    <h3>Verify the funding</h3>
+                    <p>
+                        A fully funded scholarship may cover tuition and
+                        selected living costs. It may not cover every
+                        personal expense, visa cost or initial travel cost.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="disclaimer">
+            <h3>Data and accuracy notice</h3>
+            <p>
+                This website is an educational information project.
+                Scholarship benefits, eligibility rules, deadlines and
+                available programmes can change every academic year.
+                Always check the latest official announcement before
+                submitting an application. The information shown here
+                is a general guide, not an admission or scholarship guarantee.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Scholarship Information Portal | Student Project</p>
+        <p>Information should be verified through official sources.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
